@@ -1,0 +1,46 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background: #ffffff;
+  color: #2c3e50;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.container {
+  max-width: 600px;
+  padding: 30px;
+}
+
+.maintenance-img {
+  max-width: 350px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #1e3a8a;
+}
+
+p {
+  margin-bottom: 12px;
+  font-size: 1rem;
+  color: #4570b5;
+  line-height: 1.5;
+}
+
+.signature {
+  margin-top: 15px;
+  font-style: italic;
+  color: #4269b7;
+}

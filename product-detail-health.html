@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏥Health Insurance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" role="banner">
+    <div class="header-inner">
+    <div class="logo-group">
+      <a href="home.html" class="logo">MyInsurance</a>
+      <a href="history.html" class="history-link">Purchase History</a>
+    </div>
+
+    <nav class="header-nav" aria-label="Main navigation">
+      <span class="login-msg">Login to start making a purchase</span>
+      <a href="login.html" class="btn btn-login">Login</a>
+      <a href="signup.html" class="btn btn-signup">Sign Up</a>
+
+      <span class="greet">Hi, User!</span>
+      <a href="#" id="logoutBtn" class="btn btn-logout">Logout</a>
+    </nav>
+    </div>
+  </header>
+  <main>
+    <h1>Health Insurance</h1>
+    <div class="product-detail-images">
+      <img src="img/sick.jpg" alt="Car accident safety airbags">
+      <img src="img/expensivebill.jpg" alt="Car insurance illustration">
+    </div>
+
+    <p class="product-description">
+    Stay protected against unexpected medical expenses with our comprehensive health insurance. 
+    It covers hospitalization, critical illness treatments, doctor consultations, and even preventive care services. 
+    With access to a wide network of hospitals and cashless claims, you and your loved ones can focus on recovery, not bills. 
+    Choose a plan that secures both your health and your future.
+    </p>
+
+    <button onclick="window.location.href='buy-health.html'">Buy Now</button>
+    <button class="back-btn" onclick="goBack()">← Back</button>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>

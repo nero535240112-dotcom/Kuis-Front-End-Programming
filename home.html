@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home - Insurance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="logged-out">
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+    <div class="logo-group">
+      <a href="home.html" class="logo">MyInsurance</a>
+      <a href="history.html" class="history-link">Purchase History</a>
+    </div>
+
+    <nav class="header-nav" aria-label="Main navigation">
+      <span class="login-msg">Login to start making a purchase</span>
+      <a href="login.html" class="btn btn-login">Login</a>
+      <a href="signup.html" class="btn btn-signup">Sign Up</a>
+
+      <span class="greet">Hi, User!</span>
+      <a href="#" id="logoutBtn" class="btn btn-logout">Logout</a>
+    </nav>
+    </div>
+  </header>
+
+
+  <main class="content">
+    <section class="hero container">
+      <h2>Choose your insurance</h2>
+      <p class="sub">Pick a product to see details and start the purchase flow.</p>
+    </section>
+
+    <section class="products container" aria-labelledby="products-heading">
+      <h3 id="products-heading" class="visually-hidden">Products</h3>
+
+      <ul class="product-list">
+        <li>
+          <a href="product-detail-car.html" class="product" aria-label="Car Insurance">
+            <img src="img/car.jpg" alt="Car Insurance" class="product-img">
+            <div class="product">Car Insurance</div>
+          </a>
+        </li>
+
+        <li>
+          <a href="product-detail-health.html" class="product" aria-label="Health Insurance">
+            <img src="img/health.jpg" alt="Health Insurance" class="product-img">
+            <div class="product">Health Insurance</div>
+          </a>
+        </li>
+
+        <li>
+          <a href="product-detail-life.html" class="product" aria-label="Life Insurance">
+            <img src="img/life.jpg" alt="Life Insurance" class="product-img">
+            <div class="product">Life Insurance</div>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

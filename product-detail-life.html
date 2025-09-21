@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📃Life Insurance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" role="banner">
+    <div class="header-inner">
+    <div class="logo-group">
+      <a href="home.html" class="logo">MyInsurance</a>
+      <a href="history.html" class="history-link">Purchase History</a>
+    </div>
+
+    <nav class="header-nav" aria-label="Main navigation">
+      <span class="login-msg">Login to start making a purchase</span>
+      <a href="login.html" class="btn btn-login">Login</a>
+      <a href="signup.html" class="btn btn-signup">Sign Up</a>
+
+      <span class="greet">Hi, User!</span>
+      <a href="#" id="logoutBtn" class="btn btn-logout">Logout</a>
+    </nav>
+    </div>
+  </header>
+  <main>
+    <h1>Life Insurance</h1>
+
+    <div class="product-detail-images">
+      <img src="img/lifeinsur.png" alt="life insurance visual">
+      <img src="img/lifeins.jpg" alt="actual life insurance">
+    </div>
+
+    <p class="product-description">
+    Give your family the security they deserve with our life insurance plans. 
+    In case of unforeseen events, it ensures your loved ones remain financially supported through guaranteed payouts and flexible coverage options. 
+    Whether you want protection, savings, or investment-linked benefits, our plans adapt to your life’s journey. 
+    Protect today, so tomorrow is always safe for those you care about most.
+    </p>
+
+    <button onclick="window.location.href='buy-life.html'">Buy Now</button><!--that doesnt sound right. buy life html💀-->
+    <button class="back-btn" onclick="goBack()">← Back</button>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>

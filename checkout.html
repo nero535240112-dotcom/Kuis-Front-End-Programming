@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+    <div class="logo-group">
+      <a href="home.html" class="logo">MyInsurance</a>
+      <a href="history.html" class="history-link">Purchase History</a>
+    </div>
+
+    <nav class="header-nav" aria-label="Main navigation">
+      <span class="login-msg">Login to start making a purchase</span>
+      <a href="login.html" class="btn btn-login">Login</a>
+      <a href="signup.html" class="btn btn-signup">Sign Up</a>
+
+      <span class="greet">Hi, User!</span>
+      <a href="#" id="logoutBtn" class="btn btn-logout">Logout</a>
+    </nav>
+    </div>
+  </header>
+  <main>
+  <h1>Checkout</h1>
+  <p id="checkoutInfo"></p>
+  <label>Payment Method:</label>
+  <select>
+    <option>Bank Transfer</option>
+    <option>Credit Card</option>
+    <option>QRIS</option>
+  </select>
+  <button id="payBtn">Pay Now</button>
+  <button class="back-btn" onclick="goBack()">← Back</button>
+  </main>
+  <script src="js/checkout.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

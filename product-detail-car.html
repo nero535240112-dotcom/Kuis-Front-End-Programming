@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚗Car Insurance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" role="banner">
+    <div class="header-inner">
+    <div class="logo-group">
+      <a href="home.html" class="logo">MyInsurance</a>
+      <a href="history.html" class="history-link">Purchase History</a>
+    </div>
+
+    <nav class="header-nav" aria-label="Main navigation">
+      <span class="login-msg">Login to start making a purchase</span>
+      <a href="login.html" class="btn btn-login">Login</a>
+      <a href="signup.html" class="btn btn-signup">Sign Up</a>
+
+      <span class="greet">Hi, User!</span>
+      <a href="#" id="logoutBtn" class="btn btn-logout">Logout</a>
+    </nav>
+    </div>
+  </header>
+  <main>
+    <h1>Car Insurance</h1>
+
+    <div class="product-detail-images">
+      <img src="img/airbag.jpg" alt="Car accident safety airbags">
+      <img src="img/carins.png" alt="Car insurance illustration">
+    </div>
+
+    <p class="product-description">
+      Our car insurance gives you peace of mind on every drive. It covers accidents, theft, fire, natural disasters, and third-party liabilities. 
+      With 24/7 roadside assistance and a wide repair network, you’ll always have support when you need it most. 
+      Choose the plan that fits your lifestyle and keep your journeys worry-free.
+    </p>
+
+    <button onclick="window.location.href='buy-car.html'">Buy Now</button>
+    <button class="back-btn" onclick="goBack()">← Back</button>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
